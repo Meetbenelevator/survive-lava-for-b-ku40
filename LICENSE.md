@@ -1,4 +1,4 @@
-#  
+#  Experience be a lucky block like never before with advanced be a lucky block Scripts, the #1 Script. Includes silent aim and no cooldown for
 
 
 
